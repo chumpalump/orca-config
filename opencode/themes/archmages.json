@@ -6,11 +6,11 @@
       "base": "#ffd43b",
       "muted": "#b08a6a",
       "faint": "#7a5c42",
-      "selection": "#1f0705",
       "action": {
         "primary": {
           "base": "#e8b92a",
           "$hovered": "#ffd43b",
+          "$focused": "#ffd43b",
           "$disabled": "#7a5c42"
         },
         "secondary": {
@@ -24,12 +24,18 @@
           "$disabled": "#7a5c42"
         }
       },
-      "formfield": "#ffd43b",
-      "feedback": "#ffd43b"
+      "formfield": {
+        "base": "#ffd43b"
+      },
+      "feedback": {
+        "error": { "base": "#ff7a6b" },
+        "warning": { "base": "#ffd43b" },
+        "success": { "base": "#8bb873" },
+        "info": { "base": "#78a4de" }
+      }
     },
     "background": {
       "base": "#2e0b07",
-      "selection": "#ffd43b",
       "raised": {
         "base": "#3f120c",
         "high": "#4d1810",
@@ -39,6 +45,7 @@
         "primary": {
           "base": "#5a430b",
           "$hovered": "#826210",
+          "$focused": "#826210",
           "$selected": "#e8b92a"
         },
         "secondary": {
@@ -54,7 +61,12 @@
         "base": "#1f0705",
         "$focused": "#2e0b07"
       },
-      "feedback": "#3f120c"
+      "feedback": {
+        "error": { "base": "#3f120c" },
+        "warning": { "base": "#3f120c" },
+        "success": { "base": "#3f120c" },
+        "info": { "base": "#3f120c" }
+      }
     },
     "border": {
       "base": "#5f2313"
@@ -65,11 +77,26 @@
     "diff": {
       "text": {
         "added": "#8bb873",
-        "removed": "#d07d58"
+        "removed": "#d07d58",
+        "context": "#b08a6a",
+        "hunkHeader": "#c99a5f"
       },
-      "context": "#b08a6a",
-      "highlight": "#5a430b",
-      "lineNumber": "#b08a6a"
+      "background": {
+        "added": "#1d2410",
+        "removed": "#331510",
+        "context": "#3f120c"
+      },
+      "highlight": {
+        "added": "#a8cc8f",
+        "removed": "#ff7a6b"
+      },
+      "lineNumber": {
+        "text": "#b08a6a",
+        "background": {
+          "added": "#241a12",
+          "removed": "#33150e"
+        }
+      }
     },
     "syntax": {
       "comment": "#b08a6a",
