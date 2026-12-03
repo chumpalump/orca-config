@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#121712",
+    "--foreground": "#39ff5c",
+    "--primary": "#2fe050",
+    "--primary-foreground": "#061306",
+    "--secondary": "#1a221a",
+    "--secondary-foreground": "#39ff5c",
+    "--muted": "#1a221a",
+    "--muted-foreground": "#79a67e",
+    "--accent": "#22301f",
+    "--accent-foreground": "#7dff99",
+    "--card": "#1a221a",
+    "--popover": "#0b0f0b",
+    "--popover-foreground": "#39ff5c",
+    "--input": "#0b0f0b",
+    "--ring": "#45ff6e",
+    "--border": "#2c3d2a",
+    "--text-link": "#5cff87",
+    "--editor-surface": "#0b0f0b",
+    "--sidebar": "#0b0f0b",
+    "--sidebar-foreground": "#79a67e",
+    "--sidebar-border": "#2c3d2a"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#5e8a63",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#45ff6e"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#7dff99"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#a8ff60"
+      }
+    },
+    {
+      "scope": [
+        "constant",
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "#d4ff4d"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#4fd0a8"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator",
+        "punctuation"
+      ],
+      "settings": {
+        "foreground": "#6fbf7a"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading",
+        "entity.name.tag"
+      ],
+      "settings": {
+        "foreground": "#7dff99"
+      }
+    },
+    {
+      "scope": "variable",
+      "settings": {
+        "foreground": "#39ff5c"
+      }
+    },
+    {
+      "scope": [
+        "markup.underline.link",
+        "string.other.link"
+      ],
+      "settings": {
+        "foreground": "#5cff87"
+      }
+    },
+    {
+      "scope": [
+        "text.html.markdown",
+        "markup.paragraph.markdown"
+      ],
+      "settings": {
+        "foreground": "#39ff5c"
+      }
+    }
+  ]
+}

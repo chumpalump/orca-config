@@ -1,9 +1,9 @@
 {
   "manifestVersion": 2,
   "id": "archmages-theme",
-  "name": "Archmages Theme",
-  "version": "0.1.5",
-  "description": "Yellow-on-dark-red theme from the Archmages Hugo site palette \u2014 app theme, terminal palette and syntax colors.",
+  "name": "Orca Config Themes",
+  "version": "0.2.0",
+  "description": "Themes from the orca-config repo: Archmages (yellow-on-dark-red) and Phosphor CRT (bright green on dark greenish gray, old terminal feel). App themes, terminal palettes and OpenCode chat TUI colors.",
   "engines": {
     "orca": ">=1.4.246"
   },
@@ -14,6 +14,11 @@
         "id": "archmages-dark",
         "title": "Archmages",
         "path": "themes/dark.json"
+      },
+      {
+        "id": "crt-dark",
+        "title": "Phosphor CRT",
+        "path": "themes/crt.json"
       }
     ],
     "terminalThemes": [
@@ -21,6 +26,11 @@
         "id": "archmages-terminal",
         "title": "Archmages Terminal",
         "path": "terminal/dark.json"
+      },
+      {
+        "id": "crt-terminal",
+        "title": "Phosphor CRT Terminal",
+        "path": "terminal/crt.json"
       }
     ]
   }
