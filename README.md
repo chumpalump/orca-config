@@ -7,6 +7,21 @@ One Orca plugin ships the **app theme** and the **terminal palette**; a
 separate OpenCode theme file styles the **agent chat panes** (the embedded
 opencode TUI).
 
+## Phosphor CRT theme (0.2.0+)
+
+Bright green (`#39ff5c`) on dark greenish gray (`#121712`), built for the
+old green-phosphor CRT terminal look. Same surfaces as Archmages: app theme
+**Phosphor CRT**, terminal palette **Phosphor CRT Terminal**, and the
+OpenCode chat TUI theme `crt` (same two-preference dance as above, with
+`crt` in place of `archmages`).
+
+### CRT font
+
+Theme files cannot set fonts. Install **VT323** (already in `~/Library/Fonts`
+if this machine ran the theme setup) and pick it in Orca's settings for the
+terminal and chat panes. Scanline/glow effects are not expressible in theme
+JSON either; the palette carries the CRT look.
+
 ## Install
 
 On any machine with Orca and its CLI:
