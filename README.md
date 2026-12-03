@@ -12,7 +12,7 @@ opencode TUI).
 On any machine with Orca and its CLI:
 
 ```sh
-orca plugin install chumpalump/orca-config
+orca plugin install chumpalump/orca-config   # app theme + terminal palette
 ```
 
 Then in Orca: **Settings → Themes** → pick **Archmages** (app) and
@@ -20,19 +20,33 @@ Then in Orca: **Settings → Themes** → pick **Archmages** (app) and
 
 ### Agent chat panes (opencode TUI)
 
+Chat panes are an embedded opencode TUI. Two things select its theme, and
+**the saved preference wins**:
+
+- `~/.config/opencode/cli.json` → `"theme": {"name": "archmages", "mode": "dark"}`
+- `~/.local/state/opencode/kv.json` → `{"theme": "archmages"}` — a previous
+  `/themes` pick saved `system` here, which silently overrode cli.json
+  (links rendered ANSI-blue forever until this was changed).
+
+Fetch the theme file and apply both:
+
 ```sh
 mkdir -p ~/.config/opencode/themes
 curl -fsSL https://raw.githubusercontent.com/chumpalump/orca-config/main/opencode/themes/archmages.json \
   -o ~/.config/opencode/themes/archmages.json
+printf '{"theme":"archmages"}' > ~/.local/state/opencode/kv.json
 ```
 
-Then set the theme in `~/.config/opencode/cli.json`:
+Or run the bundled `setup.sh` (does all of the above plus the plugin install).
 
-```json
-{
-  "$schema": "https://opencode.ai/v2/cli.json",
-  "theme": { "name": "archmages", "mode": "dark" }
-}
+### Stale chat renders
+
+Relaunching Orca *reattaches* the existing chat TUI process — it does not
+re-read theme files. After changing theme files, kill the pane so it
+respawns fresh:
+
+```sh
+pkill -f "opencode --standalone --session"
 ```
 
 ## Font size
