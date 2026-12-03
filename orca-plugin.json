@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "archmages-theme",
+  "name": "Archmages Theme",
+  "version": "0.1.0",
+  "description": "Yellow-on-dark-red theme from the Archmages Hugo site palette — app theme, terminal palette and syntax colors.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "archmages-dark",
+        "title": "Archmages",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "archmages-terminal",
+        "title": "Archmages Terminal",
+        "path": "terminal/dark.json"
+      }
+    ]
+  }
+}

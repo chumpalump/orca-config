@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#2e0b07",
+    "--foreground": "#ffd43b",
+    "--primary": "#ff7a18",
+    "--primary-foreground": "#1a0605",
+    "--secondary": "#3f120c",
+    "--secondary-foreground": "#ffd43b",
+    "--muted": "#3f120c",
+    "--muted-foreground": "#b08a6a",
+    "--accent": "#4d1810",
+    "--accent-foreground": "#ffd43b",
+    "--card": "#3f120c",
+    "--popover": "#1f0705",
+    "--popover-foreground": "#ffd43b",
+    "--input": "#1f0705",
+    "--ring": "#ffd43b",
+    "--border": "#5f2313",
+    "--editor-surface": "#1f0705",
+    "--sidebar": "#1f0705",
+    "--sidebar-foreground": "#b08a6a",
+    "--sidebar-border": "#5f2313"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#b08a6a",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#ff7a18"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#ffd43b"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#8bb873"
+      }
+    },
+    {
+      "scope": [
+        "constant",
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "#ad88df"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#78a4de"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator",
+        "punctuation"
+      ],
+      "settings": {
+        "foreground": "#c99a5f"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading",
+        "entity.name.tag"
+      ],
+      "settings": {
+        "foreground": "#ffd43b"
+      }
+    },
+    {
+      "scope": "variable",
+      "settings": {
+        "foreground": "#ffd43b"
+      }
+    },
+    {
+      "scope": [
+        "text.html.markdown",
+        "markup.paragraph.markdown"
+      ],
+      "settings": {
+        "foreground": "#ffd43b"
+      }
+    }
+  ]
+}

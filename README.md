@@ -1,0 +1,76 @@
+# Orca config — Archmages theme
+
+Yellow-on-dark-red color scheme for [Orca](https://orca.build), taken from the
+Archmages Hugo site palette and tuned for saturated colors.
+
+One Orca plugin ships the **app theme** and the **terminal palette**; a
+separate OpenCode theme file styles the **agent chat panes** (the embedded
+opencode TUI).
+
+## Install
+
+On any machine with Orca and its CLI:
+
+```sh
+orca plugin install chumpalump/orca-config
+```
+
+Then in Orca: **Settings → Themes** → pick **Archmages** (app) and
+**Archmages Terminal** (terminal panes), and restart Orca once.
+
+### Agent chat panes (opencode TUI)
+
+```sh
+mkdir -p ~/.config/opencode/themes
+curl -fsSL https://raw.githubusercontent.com/chumpalump/orca-config/main/opencode/themes/archmages.json \
+  -o ~/.config/opencode/themes/archmages.json
+```
+
+Then set the theme in `~/.config/opencode/cli.json`:
+
+```json
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": { "name": "archmages", "mode": "dark" }
+}
+```
+
+## Font size
+
+Orca stores font size in its internal settings database — it is not part of
+this repo. Set it once per machine in Orca's Settings.
+
+## Palette
+
+| Role | Color |
+| --- | --- |
+| Background (dark red) | `#2e0b07` |
+| Raised surfaces (cards, hover) | `#3f120c` / `#4d1810` |
+| Dim surfaces (popover, input, editor) | `#1f0705` |
+| Text (site yellow) | `#ffd43b` |
+| Muted text | `#b08a6a` |
+| Border | `#5f2313` |
+| Primary accent (orange) | `#ff7a18` |
+| Highlight (site yellow) | `#ffd43b` |
+
+### Terminal ANSI
+
+| Color | Normal | Bright |
+| --- | --- | --- |
+| Black | `#33150e` | `#b08a6a` |
+| Red | `#ff5f4d` | `#ff7a6b` |
+| Green | `#8bb873` | `#a8cc8f` |
+| Yellow | `#ffd43b` | `#ffe878` |
+| Blue | `#4a86c8` | `#74a5de` |
+| Magenta | `#9a6fd0` | `#ad88df` |
+| Cyan | `#429e97` | `#64b9b1` |
+| White | `#f0d478` | `#f5e9d7` |
+
+Cursor: `#ffd43b` · Foreground: `#ffd43b` · Background: `#2e0b07`
+
+## Notes
+
+- Designed for a partially colorblind user who prefers saturated colors:
+  strong lightness separation instead of muted tones.
+- Source palette: Archmages Hugo site
+  (`themes/archmages/assets/css/main.css` in the site repo).
