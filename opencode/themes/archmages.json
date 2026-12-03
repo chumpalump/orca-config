@@ -9,8 +9,8 @@
       "selection": "#1f0705",
       "action": {
         "primary": {
-          "base": "#ff7a18",
-          "$hovered": "#ffa85c",
+          "base": "#e8b92a",
+          "$hovered": "#ffd43b",
           "$disabled": "#7a5c42"
         },
         "secondary": {
@@ -37,9 +37,9 @@
       },
       "action": {
         "primary": {
-          "base": "#b34d0e",
-          "$hovered": "#e0620f",
-          "$selected": "#ff7a18"
+          "base": "#5a430b",
+          "$hovered": "#826210",
+          "$selected": "#e8b92a"
         },
         "secondary": {
           "base": "#3f120c",
@@ -85,8 +85,8 @@
     "markdown": {
       "text": "#ffd43b",
       "heading": "#ffd43b",
-      "link": "#ff7a18",
-      "linkText": "#ffa85c",
+      "link": "#ffd43b",
+      "linkText": "#ffd43b",
       "code": "#ffe878",
       "codeBlock": "#1f0705",
       "blockQuote": "#b08a6a",

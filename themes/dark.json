@@ -99,6 +99,15 @@
     },
     {
       "scope": [
+        "markup.underline.link",
+        "string.other.link"
+      ],
+      "settings": {
+        "foreground": "#ffd43b"
+      }
+    },
+    {
+      "scope": [
         "text.html.markdown",
         "markup.paragraph.markdown"
       ],
