@@ -82,7 +82,14 @@ this repo. Set it once per machine in Orca's Settings.
 
 Cursor: `#ffd43b` · Foreground: `#ffd43b` · Background: `#2e0b07`
 
-## Notes
+## Known limitation
+
+Chat pane **link color** (the underlined blue on bare URLs) is painted by
+Orca's native chat renderer itself — it does not come from the app theme, the
+terminal theme (whose schema has no link key), or the chat TUI theme (which
+terminal panes render yellow correctly). No theme file can change it today;
+Orca needs to expose a link-color token for that. Everything else about this
+theme applies fully.
 
 - Designed for a partially colorblind user who prefers saturated colors:
   strong lightness separation instead of muted tones.

@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "archmages-theme",
   "name": "Archmages Theme",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Yellow-on-dark-red theme from the Archmages Hugo site palette \u2014 app theme, terminal palette and syntax colors.",
   "engines": {
     "orca": ">=1.4.246"
