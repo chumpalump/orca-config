@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "archmages-theme",
   "name": "Orca Config Themes",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Themes from the orca-config repo: Archmages (yellow-on-dark-red) and Phosphor CRT (bright green on dark greenish gray, old terminal feel). App themes, terminal palettes and OpenCode chat TUI colors.",
   "engines": {
     "orca": ">=1.4.246"
